@@ -1,0 +1,72 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&display=swap');
+
+
+
+*{
+    font-size: 14px;
+}
+
+body{
+    font-family: "Alan Sans", sans-serif;
+}
+
+
+a{
+    text-decoration: none;
+}
+.navImg {
+  width: 100%;
+  height:60vh
+}
+.card-body{
+  text-align: center;
+}
+
+
+
+
+.newPrice{
+ color: aqua;
+}
+
+
+
+.card img {
+  /* object-fit: cover; */
+  height: 220px;
+  transition: transform 0.3s ease;
+}
+
+
+
+
+.card-title {
+  font-size: 1rem;
+  min-height: 40px;
+  line-height: 1.3;
+  color: #0d6efd; 
+}
+
+.card-title:hover {
+  text-decoration: underline;
+}
+
+
+.oldPrice {
+  font-size: 0.9rem;
+  color: red;
+  text-decoration: line-through;
+}
+
+.newPrice {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #198754;
+}
+
+
+h4.fw-bold {
+  font-size: 1.5rem;
+  color: #343a40;
+}

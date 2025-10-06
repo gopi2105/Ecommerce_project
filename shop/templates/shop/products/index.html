@@ -1,0 +1,43 @@
+{%  extends 'shop/layouts/main.html'%}
+
+
+{% block title %}
+    Bizon Online Shopping 
+{% endblock title%}
+
+
+
+{% block content %}
+
+
+<section class="bg-light py-4 my-5">
+    <div class="container">
+        <div class="row">
+            
+            <div class="col-12">
+                <h4 class="mb-3"> {{catagory_name}}  Products</h4>
+                <hr style="border: color #b8b8b8;">
+            </div>
+             {% for item in products %}
+      <div class="col-md-4 col-lg-3">
+        <div class="card my-3">
+               <img src="{{ item.productImage.url }}" class="card-img-top shadow-sm p-3 mb-2 bg-body rounded" alt="{{ item.name }}">
+          <div class="card-body carr">
+              <a href="{% url 'product_details' catagory_name item.name %}">
+              <h5 class="card-title text-primary">{{ item.name }}</h5>
+              <p class="card-text"> </p>
+              <span class=" float-start oldPrice">Rs {{ item.originalPrice|stringformat:"d" }}</span>
+              <span class=" float-end newPrice ">Rs{{ item.newPrice|stringformat:"d"}}</span>
+            
+            </a>
+          </div>
+        </div>
+      </div>
+      {% endfor %}
+            
+        </div>
+    </div>
+
+</section>
+   
+{% endblock content%}
