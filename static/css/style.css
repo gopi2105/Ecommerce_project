@@ -52,17 +52,25 @@ a{
   text-decoration: underline;
 }
 
+.maincontainer{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 50px;
+  justify-content: center;
+  align-items: center;
+}
 
 .oldPrice {
   font-size: 0.9rem;
   color: red;
-  text-decoration: line-through;
+  /* text-decoration: line-through; */
 }
 
 .newPrice {
   font-size: 1rem;
   font-weight: 600;
-  color: #198754;
+  color: green;
+  /* background-color: green; */
 }
 
 
@@ -70,3 +78,23 @@ h4.fw-bold {
   font-size: 1.5rem;
   color: #343a40;
 }
+
+.hot{
+   position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: red;
+    color: white;
+    font-weight: bold;
+    padding: 4px 8px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+
+.pic-box{
+  position: relative;
+}
+
+
+
